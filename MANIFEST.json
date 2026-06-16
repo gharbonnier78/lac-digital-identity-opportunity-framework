@@ -1,0 +1,415 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": ".github/workflows/build-paper.yml",
+      "bytes": 850,
+      "sha256": "1179a448a60be6b9f2b511ce3d2002b3a0186319a68e4886dbdcfef4c7705375"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 301,
+      "sha256": "0da3e140d400fa4e3f3a4a4f8f221bfd60df482096de02f21abf240908762326"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 851,
+      "sha256": "1e9830f4e419cf66537d3890b50709041e40c078f30e6ec4be769b9a62692fb5"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1075,
+      "sha256": "47fb952a4ef909f11f4304c01958bda5e96cd8f5cd887cbfddd50fa30fd05553"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1225,
+      "sha256": "75bfaf8be6a1a4ffedd33acd0aa8006c1e91560e9c25128880c20341a37e5376"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "sha256": "836ddd0e7e8448b1a396e5a22ea93eb2d4b8d7e10ca6416fdcdba964e336fe3b"
+    },
+    {
+      "path": "LICENSE-DOCS",
+      "bytes": 701,
+      "sha256": "9f8fe31472ea3b12c5a04b928bf7239fcc7331989db36cf8440c871325c09b9c"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 720,
+      "sha256": "dfe5e8a94386c659b11a1d31e85aa95f7652d23e9d47f45065b394da150b1cf4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5932,
+      "sha256": "a6d4f93d11f38ebdc1bc3e61919906a7d756c1f0a49195104d00b31e6584b211"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1186,
+      "sha256": "4304b91c78aa3799e0389024fea5dd86b402c90b03840b1cfdf3bbe6e74e852d"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 2014,
+      "sha256": "48a5997f1b8cb3068c4170018964034dcea118dc8ba373de86770ba75262245e"
+    },
+    {
+      "path": "data/adoption_metrics_excerpt.csv",
+      "bytes": 982,
+      "sha256": "05fbb79136225f78c667ac5e27ba6ff9fe5fddfb39c5aee7c93b758aefdcc820"
+    },
+    {
+      "path": "data/country_snapshot.csv",
+      "bytes": 6671,
+      "sha256": "fc5c00fa5bbb66c0dbb0e55e89b5fa9796520104626e10c0390ac214571eced7"
+    },
+    {
+      "path": "data/field_dictionary.csv",
+      "bytes": 970,
+      "sha256": "77852e2aa25f12b0904900e1f7bb74807671aa9dc4ee504a6b9366480fd1e2fd"
+    },
+    {
+      "path": "data/maturity_coordinates.csv",
+      "bytes": 760,
+      "sha256": "1d3d6cee64dd01b89a3d2889a2e08a8ac91759ba48e9d504da3b1e37f602e604"
+    },
+    {
+      "path": "data/opportunity_scores.csv",
+      "bytes": 704,
+      "sha256": "db438bdae137cfbf050ce2f1d57f5022de8abe5a78fae49e34ae4741bf05d9e6"
+    },
+    {
+      "path": "data/source_registry.csv",
+      "bytes": 3419,
+      "sha256": "5ef54c0816da5727a807d8c3528cf955ea69a695536a6f52d73e5b2eeb31863e"
+    },
+    {
+      "path": "dist/figures-review.pdf",
+      "bytes": 2760108,
+      "sha256": "d9efb3b8f55bf4efad7237cb35b198d580ea54d1e1dbc15cb1c7b214feddd116"
+    },
+    {
+      "path": "dist/lac-digital-identity-opportunity-framework-v0.1.0.pdf",
+      "bytes": 584311,
+      "sha256": "b6a3d7cade8cd22881bc6598aad0e99308f6f52aad84dbd368d34e160fa9bb8c"
+    },
+    {
+      "path": "docs/evidence_protocol.md",
+      "bytes": 1659,
+      "sha256": "2bb26d2ccfcf0146e9ec57ecee0f33073b6bc421d78f980d0d9b10f6d8c49b6d"
+    },
+    {
+      "path": "docs/figure_catalog.md",
+      "bytes": 1941,
+      "sha256": "eaa4507840a15b97225119168487cb28c70e7fb568eb031542dd1e2bf88e234e"
+    },
+    {
+      "path": "docs/github_publish_checklist.md",
+      "bytes": 548,
+      "sha256": "3ce3dbb026a362b81e4fdfd11affd2223205468d4f21a93fc0c32b7bb18f1f32"
+    },
+    {
+      "path": "docs/methodology.md",
+      "bytes": 2829,
+      "sha256": "1cd87fe6f83b71697f7bd04dc630f6cc08c27c89b23108b50959cc598f59e650"
+    },
+    {
+      "path": "docs/publish_to_github.md",
+      "bytes": 633,
+      "sha256": "c0f374934d570ea6fcfde24811c4b6f061ea02ecdaed68421914e0766e5d63d2"
+    },
+    {
+      "path": "docs/research_roadmap.md",
+      "bytes": 1460,
+      "sha256": "f8ae25574778070ccbe13d44cb62435e5413edf149587edccd31fb709fa1f0ac"
+    },
+    {
+      "path": "figures/pdf/figure_01_identity_assets_to_dpi.pdf",
+      "bytes": 25631,
+      "sha256": "9d302d7d525404c86b140d43c57c60afbd487e4d4fe168274035f1fb085071a9"
+    },
+    {
+      "path": "figures/pdf/figure_02_five_layer_stack.pdf",
+      "bytes": 25106,
+      "sha256": "b6c6bb3e2e441eb1045eaa609d3b506860167dadf9523f09737842d8e7e36f03"
+    },
+    {
+      "path": "figures/pdf/figure_03_lac_maturity_map.pdf",
+      "bytes": 31659,
+      "sha256": "f0384e22fc51f7d5111cd55faab3c501dbf000db3ebb685c4aa5f75a57d63e68"
+    },
+    {
+      "path": "figures/pdf/figure_04_adoption_gap_heatmap.pdf",
+      "bytes": 46922,
+      "sha256": "34f221ae29b93942e62ae512e7f8531897242df5c8a63db231fe504b5551fdc1"
+    },
+    {
+      "path": "figures/pdf/figure_05_commercial_opportunity_matrix.pdf",
+      "bytes": 29090,
+      "sha256": "26526b07d3b9431930b09067db69354ecbec2c854795ffd6027169051bbcadf6"
+    },
+    {
+      "path": "figures/pdf/figure_06_idlac_interoperability_network.pdf",
+      "bytes": 25605,
+      "sha256": "d0fd702e84a4087cd39dcd6513b8da8f44a23a214d2f9caa0e718de93e56e0e1"
+    },
+    {
+      "path": "figures/pdf/figure_07_citizen_centered_journey.pdf",
+      "bytes": 28453,
+      "sha256": "76b34f46214ca32450cb3e4deb698ddc769813a5e97a269cac094c3b7cc1fe70"
+    },
+    {
+      "path": "figures/pdf/figure_08_full_system_commercial_stack.pdf",
+      "bytes": 27770,
+      "sha256": "62529bb7b8222268f51e3f40209d54e590f898fad3b00a7e19a2de96cdf28cf2"
+    },
+    {
+      "path": "figures/pdf/figure_09_evidence_quality_pyramid.pdf",
+      "bytes": 24914,
+      "sha256": "d61bc4c284362e1a0669bb1f9f02d1a7b85dd27f723caa0c65f180b8ab054c49"
+    },
+    {
+      "path": "figures/png/figure_01_identity_assets_to_dpi.png",
+      "bytes": 289687,
+      "sha256": "16c78ad5478751304344efc88db72107c0b6c6a1ee982cb57e8d6385961ae176"
+    },
+    {
+      "path": "figures/png/figure_02_five_layer_stack.png",
+      "bytes": 373080,
+      "sha256": "7d3dfd311095eaea67aa4d566895d248d693aa489f62e1aee002c3256ac5fa74"
+    },
+    {
+      "path": "figures/png/figure_03_lac_maturity_map.png",
+      "bytes": 397314,
+      "sha256": "94c196bf0197579d3ee00c3c663522693d3fe4e00bc64f25fd818bd1d874f4bf"
+    },
+    {
+      "path": "figures/png/figure_04_adoption_gap_heatmap.png",
+      "bytes": 291992,
+      "sha256": "d270a49de661e99e1b633e8fdf3568d3cf2679a9e694073ede6224d83e7d5da7"
+    },
+    {
+      "path": "figures/png/figure_05_commercial_opportunity_matrix.png",
+      "bytes": 343290,
+      "sha256": "783d0ce15cf0a2b77cd4b6a67a3fa38362e9ad4e64d106adb1ef68394c6357c9"
+    },
+    {
+      "path": "figures/png/figure_06_idlac_interoperability_network.png",
+      "bytes": 305928,
+      "sha256": "6335cad17a681228d6a1967cae2c3ec8fe5080b08f29dc4c416096eaa9525331"
+    },
+    {
+      "path": "figures/png/figure_07_citizen_centered_journey.png",
+      "bytes": 291995,
+      "sha256": "d95e12cc3c3585101fdc206d74cdb5fc723a58fffe00bcfb79543d32612b5ae8"
+    },
+    {
+      "path": "figures/png/figure_08_full_system_commercial_stack.png",
+      "bytes": 325442,
+      "sha256": "58c5dc0fbd9891e8d9db664826d9b30734daffe2d3ac228efb83bc328ad8f767"
+    },
+    {
+      "path": "figures/png/figure_09_evidence_quality_pyramid.png",
+      "bytes": 283415,
+      "sha256": "43ab6a599a527baa3de8838ff2ca395d5de5b546ec5adc19668b2b30b51a0333"
+    },
+    {
+      "path": "figures/svg/figure_01_identity_assets_to_dpi.svg",
+      "bytes": 15014,
+      "sha256": "ec3f09855ff282a56881f8b52e37e0f8ba0dc422e16695a19b41ca4829140c93"
+    },
+    {
+      "path": "figures/svg/figure_02_five_layer_stack.svg",
+      "bytes": 16295,
+      "sha256": "1888db27f6eda370528641be9b11e3d62ee2502be309ceb6f29e61ef18a318ae"
+    },
+    {
+      "path": "figures/svg/figure_03_lac_maturity_map.svg",
+      "bytes": 37879,
+      "sha256": "d809d79159030ecdf4cfc6a921d93f0698933542274752cc2cf1a55a3d10e9be"
+    },
+    {
+      "path": "figures/svg/figure_04_adoption_gap_heatmap.svg",
+      "bytes": 49023,
+      "sha256": "9117ad8f51df33bd14ba74f9cbd1a74970ac972e6f63d0ca725ec0caa78c1822"
+    },
+    {
+      "path": "figures/svg/figure_05_commercial_opportunity_matrix.svg",
+      "bytes": 28947,
+      "sha256": "3c4732e9c15d36cb67b96aca762a2cb28b6b33e857e927715e8b72f974dcc406"
+    },
+    {
+      "path": "figures/svg/figure_06_idlac_interoperability_network.svg",
+      "bytes": 17538,
+      "sha256": "0b918b02359965b0e23a89e5c17b3b2ccbcdcf2aef3e711fdf53a315fef6eace"
+    },
+    {
+      "path": "figures/svg/figure_07_citizen_centered_journey.svg",
+      "bytes": 21823,
+      "sha256": "d8d8f7a884affec341e053b27adf4b2ad7ca3b04ec526534379b0ab5a8b8bb63"
+    },
+    {
+      "path": "figures/svg/figure_08_full_system_commercial_stack.svg",
+      "bytes": 20608,
+      "sha256": "22dc6de7d15d6de3282814e10ad0e795df2b6c790b9bf255d9b2f4ffb654a703"
+    },
+    {
+      "path": "figures/svg/figure_09_evidence_quality_pyramid.svg",
+      "bytes": 9150,
+      "sha256": "a54d672e210fcbef64e214449d59e33cb31dd95df29a2275eb194e4b27fce81d"
+    },
+    {
+      "path": "paper/generated/adoption_excerpt_table.tex",
+      "bytes": 751,
+      "sha256": "ea6a268af449a1035c580d380f7dfadfdee73aa4f723fa803ccb3786c21b614d"
+    },
+    {
+      "path": "paper/generated/archetype_counts.tex",
+      "bytes": 68,
+      "sha256": "cc18b5af98d2e87d31053755ea8777e6f5a34fd3a444a0ff08e35ad486cb83d7"
+    },
+    {
+      "path": "paper/generated/country_snapshot_table.tex",
+      "bytes": 4062,
+      "sha256": "caeea48bdbf626ec5d3993d4f6cf8925fbcf20ddfd0838875ca6615ec1323ced"
+    },
+    {
+      "path": "paper/generated/source_registry_table.tex",
+      "bytes": 1476,
+      "sha256": "3debbce8f771f0f8944703bb7edf578d4da1a93feaefd18eb16b6e239f633d00"
+    },
+    {
+      "path": "paper/main.bbl",
+      "bytes": 22343,
+      "sha256": "ececc85c2975ca1756197aa47eff336bca0b6a02719e7b5d946cce0c50b840ac"
+    },
+    {
+      "path": "paper/main.tex",
+      "bytes": 4510,
+      "sha256": "83af0115cf4c68bdf34cb853e0bac0113c89a25fd050fdec109957967ecddd8e"
+    },
+    {
+      "path": "paper/references.bib",
+      "bytes": 6304,
+      "sha256": "93513b6362d5beddf049c08f6ef4e751419e76530456ae5b6dd7aea306698af0"
+    },
+    {
+      "path": "paper/sections/01_introduction.tex",
+      "bytes": 3885,
+      "sha256": "487649de107dc61f96c04129701619a34bfb692ca8efca2efefb8f3a9eca9b00"
+    },
+    {
+      "path": "paper/sections/02_problem_and_related_work.tex",
+      "bytes": 5028,
+      "sha256": "73dd2bf81b457e3b868306e15f7402684dc593c63a4a69003dfe47a852fa6fab"
+    },
+    {
+      "path": "paper/sections/03_conceptual_framework.tex",
+      "bytes": 4468,
+      "sha256": "3eacf15705b884f6313d7720aa62426c3227b89d9da8773e2d1cc6300a28178d"
+    },
+    {
+      "path": "paper/sections/04_questions_hypotheses.tex",
+      "bytes": 2809,
+      "sha256": "5383750ce13099a3d94d2b3c9fc2cae04e11699a01a9eb401e75f6d7bf8ac474"
+    },
+    {
+      "path": "paper/sections/05_data_methodology.tex",
+      "bytes": 5089,
+      "sha256": "ebe4c4e5a120e80715a08d6f75b877c5024fff1b789288f5b8e3ee1d844b35a4"
+    },
+    {
+      "path": "paper/sections/06_preliminary_findings.tex",
+      "bytes": 3573,
+      "sha256": "6399c5b2d7c8617790bff53dd2969b7eb1f47e53a0a2a46f5f086c28b90be8e9"
+    },
+    {
+      "path": "paper/sections/07_opportunity_model.tex",
+      "bytes": 4695,
+      "sha256": "69880556810a5962c00bdf36994fcf0eb8b83e4a3632509eac92c544f6e73879"
+    },
+    {
+      "path": "paper/sections/08_country_archetypes.tex",
+      "bytes": 5308,
+      "sha256": "ecff40207b5389c2bfb2dfe216a8531bc7791855587016db077b5073cc1188ea"
+    },
+    {
+      "path": "paper/sections/09_citizen_centered_architecture.tex",
+      "bytes": 3774,
+      "sha256": "589d6d8d7404e526287e220fd72aa827af098c53a777b574cfb1a547b1ba16ab"
+    },
+    {
+      "path": "paper/sections/10_trust_security_biometrics.tex",
+      "bytes": 3725,
+      "sha256": "c10df8ea7feccbf50c77bd0b732fb31d99b6cadcd8b4dba165cd83d39fbcf00f"
+    },
+    {
+      "path": "paper/sections/11_regional_interoperability.tex",
+      "bytes": 2896,
+      "sha256": "4e55600f8bdc53159e94a997d7898b7ae623a2312c56b393886bdd034fe42eef"
+    },
+    {
+      "path": "paper/sections/12_validation_limitations.tex",
+      "bytes": 3393,
+      "sha256": "7531bee54a81da2fb2ed6f052080e7483715b2d204a6124a55620ef80ddc3fe2"
+    },
+    {
+      "path": "paper/sections/13_implementation_roadmap.tex",
+      "bytes": 2854,
+      "sha256": "75b364ee5c90424a84412e4e5c9de6607ef9c249caadbbc1a237721f61a60965"
+    },
+    {
+      "path": "paper/sections/14_conclusion.tex",
+      "bytes": 2235,
+      "sha256": "30019dd4ffd0f4ef4efd131361e7e042b143bb09fbc1e114bef61f1677cd842a"
+    },
+    {
+      "path": "paper/sections/a_country_snapshot.tex",
+      "bytes": 319,
+      "sha256": "b7ac35d6e5f8e5be286130ec3f2662a396a9fab4f9ca52ec6c07ac9743cad6ed"
+    },
+    {
+      "path": "paper/sections/b_sources_and_fields.tex",
+      "bytes": 965,
+      "sha256": "06529073e7494c4fd418283ca5d23319541086e6da4e8b244e158933ded6c56f"
+    },
+    {
+      "path": "paper/sections/c_figure_notes.tex",
+      "bytes": 966,
+      "sha256": "a119f48783c99d69bc4d8576d3073f950a300d992c119798f6af9f0f308d24ff"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 38,
+      "sha256": "d73b31c99783abd28b660eb98de67c68260b4f41f585ea3a496be2d290ff44eb"
+    },
+    {
+      "path": "scripts/check_links.py",
+      "bytes": 422,
+      "sha256": "15206f93bc89f027f7ef863868c347f17db9fb4ef703e0286c7d17f011ddb98c"
+    },
+    {
+      "path": "scripts/convert_figures.py",
+      "bytes": 785,
+      "sha256": "8880a04a5710e5ac38039e5af7452fe120642df3b32d4e857149e1713d550f51"
+    },
+    {
+      "path": "scripts/export_latex_tables.py",
+      "bytes": 4378,
+      "sha256": "640daa8a5b07fe604f1d75444461105e089cae1f148413ecafc6f5459fbceda7"
+    },
+    {
+      "path": "scripts/validate_data.py",
+      "bytes": 4419,
+      "sha256": "71940c026e2deafa47daecc81f5321eac7daf71f583351bf925c27052490536e"
+    },
+    {
+      "path": "third_party/README.md",
+      "bytes": 821,
+      "sha256": "8d98d962e188608e41196e715b9d39e39219f25b3abbe3e26c47ed3015cb4ae3"
+    }
+  ]
+}

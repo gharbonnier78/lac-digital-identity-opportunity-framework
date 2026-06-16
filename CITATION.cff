@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this working paper and research package using the metadata below."
+title: "From Identity Assets to Digital Public Infrastructure: A Maturity and Market-Opportunity Framework for Digital Identity in Latin America and the Caribbean"
+type: software
+authors:
+  - family-names: Harbonnier
+    given-names: Guillaume
+version: 0.1.0
+date-released: 2026-06-16
+repository-code: "https://github.com/gharbonnier78/lac-digital-identity-opportunity-framework"
+url: "https://github.com/gharbonnier78/lac-digital-identity-opportunity-framework"
+license: MIT
+keywords:
+  - digital identity
+  - civil registry
+  - digital public infrastructure
+  - Latin America
+  - Caribbean
+  - idLAC
+  - interoperability
+  - citizen-centered services
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Harbonnier
+      given-names: Guillaume
+  title: "From Identity Assets to Digital Public Infrastructure: A Maturity and Market-Opportunity Framework for Digital Identity in Latin America and the Caribbean"
+  year: 2026
+  month: 6
+  version: 0.1.0

@@ -1,0 +1,73 @@
+\section{Commercial opportunity model}
+
+\subsection{Need is not the same as opportunity}
+
+A country with the weakest identity system may have the greatest social need but not the highest near-term implementation feasibility. Conversely, an advanced country may have a valuable and well-funded missing layer, such as national federation, high-assurance wallet onboarding, or cross-border recognition.
+
+The opportunity model therefore distinguishes \emph{opportunity pressure} from \emph{feasibility}. Opportunity pressure includes population scale, service pain, fraud and administrative friction, modernization urgency, and gap severity. Feasibility includes institutional readiness, political sponsorship, funding signals, procurement capacity, available feeder systems, and ability to operate the resulting platform.
+
+\subsection{A gated score}
+
+A future quantitative model can use a weighted geometric mean:
+
+\begin{equation}
+O_i = 100 \times \prod_{k=1}^{K} z_{ik}^{w_k}, \qquad \sum_{k=1}^{K} w_k = 1,
+\end{equation}
+
+where each $z_{ik}\in[0,1]$ represents a normalized factor such as foundational readiness, gap severity, adoption potential, modernization momentum, interoperability pressure, financing probability, and execution capacity.
+
+The geometric form is useful because it creates a gate effect. Very low execution feasibility cannot be entirely offset by high need. The score should nevertheless be accompanied by the individual dimensions; no composite can substitute for diagnosis.
+
+\subsection{Illustrative prioritization}
+
+Figure~\ref{fig:opportunity-matrix} displays a preliminary market-research map. The coordinates are committed in \path{data/opportunity_scores.csv}. They are transparent analytical estimates, not forecasts of contract timing, revenue, or procurement probability.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_05_commercial_opportunity_matrix.pdf}
+  \caption{Illustrative opportunity matrix. Prime targets combine meaningful missing stack, modernization pressure, financing, and institutional feasibility.}
+  \label{fig:opportunity-matrix}
+\end{figure}
+
+The four quadrants imply different engagement models:
+
+\begin{description}
+  \item[Prime strategic targets.] High opportunity pressure and high feasibility. The offer should address architecture, ecosystem activation, interoperability, and measurable service outcomes.
+  \item[High need / harder execution.] Significant public need but stronger institutional, financing, or political constraints. Engagement may require multilateral support, phased foundations, and stronger safeguards.
+  \item[Niche / fast pilots.] Smaller markets with reasonable feasibility. Shared or modular architectures can demonstrate value quickly.
+  \item[Monitor / foundations.] Evidence, institutional capacity, or timing is insufficient for a broad transformation program. Research and relationship-building may precede implementation.
+\end{description}
+
+\subsection{Opportunity plays by archetype}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Primary opportunity plays by maturity archetype.}
+\label{tab:plays}
+\begin{tabularx}{\linewidth}{p{0.18\linewidth}X X}
+\toprule
+Archetype & Binding constraint & Typical opportunity play \\
+\midrule
+Nascent & Foundational identity, legal authority, or operational authentication missing & Civil registry, unique identity, inclusive enrollment, minimal viable credential, legal and governance roadmap \\
+Technology-focused & Technology outpaces trust and governance & Redress, privacy, assurance policy, auditability, data governance, federation, lifecycle operations \\
+Regulation-driven & Framework exists but services and relying parties are inactive & Authentication gateway, service catalog, banking/telecom/health integration, incentives, adoption dashboard \\
+Leader & Domestic stack works but must evolve and interoperate & Wallets and VCs, selective disclosure, idLAC, advanced observability, post-quantum and cross-border trust \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Commercial value should be tied to public value}
+
+A full-system opportunity is defensible only when it improves public outcomes. The commercial model should therefore quantify shared value:
+
+\begin{itemize}
+  \item lower cost and time for citizen transactions;
+  \item fewer duplicate documents and in-person visits;
+  \item lower KYC and onboarding cost for relying parties;
+  \item lower fraud and duplicate-beneficiary risk;
+  \item faster correction and assisted service;
+  \item higher inclusion and successful enrollment;
+  \item reduced integration duplication across agencies;
+  \item lower long-term lock-in and migration cost.
+\end{itemize}

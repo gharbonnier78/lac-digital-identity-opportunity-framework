@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="983.936pt" height="516.24pt" viewBox="0 0 983.936 516.24" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-11T22:04:17.470039</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 516.24 
+L 983.936 516.24 
+L 983.936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 67.5648 438.74352 
+L 360.4032 438.74352 
+Q 376.4736 438.74352 376.4736 429.76224 
+L 376.4736 375.87456 
+Q 376.4736 366.89328 360.4032 366.89328 
+L 67.5648 366.89328 
+Q 51.4944 366.89328 51.4944 375.87456 
+L 51.4944 429.76224 
+Q 51.4944 438.74352 67.5648 438.74352 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f2994a; stroke: #f2994a; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 388.9728 438.74352 
+L 592.5312 438.74352 
+Q 608.6016 438.74352 608.6016 429.76224 
+L 608.6016 375.87456 
+Q 608.6016 366.89328 592.5312 366.89328 
+L 388.9728 366.89328 
+Q 372.9024 366.89328 372.9024 375.87456 
+L 372.9024 429.76224 
+Q 372.9024 438.74352 388.9728 438.74352 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 630.0288 438.74352 
+L 842.5152 438.74352 
+Q 858.5856 438.74352 858.5856 429.76224 
+L 858.5856 375.87456 
+Q 858.5856 366.89328 842.5152 366.89328 
+L 630.0288 366.89328 
+Q 613.9584 366.89328 613.9584 375.87456 
+L 613.9584 429.76224 
+Q 613.9584 438.74352 630.0288 438.74352 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #ffffff; stroke: #f2994a; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 67.5648 371.38392 
+L 360.4032 371.38392 
+Q 376.4736 371.38392 376.4736 362.40264 
+L 376.4736 308.51496 
+Q 376.4736 299.53368 360.4032 299.53368 
+L 67.5648 299.53368 
+Q 51.4944 299.53368 51.4944 308.51496 
+L 51.4944 362.40264 
+Q 51.4944 371.38392 67.5648 371.38392 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #7b61ff; stroke: #7b61ff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 388.9728 371.38392 
+L 592.5312 371.38392 
+Q 608.6016 371.38392 608.6016 362.40264 
+L 608.6016 308.51496 
+Q 608.6016 299.53368 592.5312 299.53368 
+L 388.9728 299.53368 
+Q 372.9024 299.53368 372.9024 308.51496 
+L 372.9024 362.40264 
+Q 372.9024 371.38392 388.9728 371.38392 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 630.0288 371.38392 
+L 842.5152 371.38392 
+Q 858.5856 371.38392 858.5856 362.40264 
+L 858.5856 308.51496 
+Q 858.5856 299.53368 842.5152 299.53368 
+L 630.0288 299.53368 
+Q 613.9584 299.53368 613.9584 308.51496 
+L 613.9584 362.40264 
+Q 613.9584 371.38392 630.0288 371.38392 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #ffffff; stroke: #7b61ff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 67.5648 304.02432 
+L 360.4032 304.02432 
+Q 376.4736 304.02432 376.4736 295.04304 
+L 376.4736 241.15536 
+Q 376.4736 232.17408 360.4032 232.17408 
+L 67.5648 232.17408 
+Q 51.4944 232.17408 51.4944 241.15536 
+L 51.4944 295.04304 
+Q 51.4944 304.02432 67.5648 304.02432 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #2f80ed; stroke: #2f80ed; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 388.9728 304.02432 
+L 592.5312 304.02432 
+Q 608.6016 304.02432 608.6016 295.04304 
+L 608.6016 241.15536 
+Q 608.6016 232.17408 592.5312 232.17408 
+L 388.9728 232.17408 
+Q 372.9024 232.17408 372.9024 241.15536 
+L 372.9024 295.04304 
+Q 372.9024 304.02432 388.9728 304.02432 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 630.0288 304.02432 
+L 842.5152 304.02432 
+Q 858.5856 304.02432 858.5856 295.04304 
+L 858.5856 241.15536 
+Q 858.5856 232.17408 842.5152 232.17408 
+L 630.0288 232.17408 
+Q 613.9584 232.17408 613.9584 241.15536 
+L 613.9584 295.04304 
+Q 613.9584 304.02432 630.0288 304.02432 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #ffffff; stroke: #2f80ed; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 67.5648 236.66472 
+L 360.4032 236.66472 
+Q 376.4736 236.66472 376.4736 227.68344 
+L 376.4736 173.79576 
+Q 376.4736 164.81448 360.4032 164.81448 
+L 67.5648 164.81448 
+Q 51.4944 164.81448 51.4944 173.79576 
+L 51.4944 227.68344 
+Q 51.4944 236.66472 67.5648 236.66472 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #00a6a6; stroke: #00a6a6; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 388.9728 236.66472 
+L 592.5312 236.66472 
+Q 608.6016 236.66472 608.6016 227.68344 
+L 608.6016 173.79576 
+Q 608.6016 164.81448 592.5312 164.81448 
+L 388.9728 164.81448 
+Q 372.9024 164.81448 372.9024 173.79576 
+L 372.9024 227.68344 
+Q 372.9024 236.66472 388.9728 236.66472 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 630.0288 236.66472 
+L 842.5152 236.66472 
+Q 858.5856 236.66472 858.5856 227.68344 
+L 858.5856 173.79576 
+Q 858.5856 164.81448 842.5152 164.81448 
+L 630.0288 164.81448 
+Q 613.9584 164.81448 613.9584 173.79576 
+L 613.9584 227.68344 
+Q 613.9584 236.66472 630.0288 236.66472 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #ffffff; stroke: #00a6a6; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 67.5648 169.30512 
+L 360.4032 169.30512 
+Q 376.4736 169.30512 376.4736 160.32384 
+L 376.4736 106.43616 
+Q 376.4736 97.45488 360.4032 97.45488 
+L 67.5648 97.45488 
+Q 51.4944 97.45488 51.4944 106.43616 
+L 51.4944 160.32384 
+Q 51.4944 169.30512 67.5648 169.30512 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 388.9728 169.30512 
+L 592.5312 169.30512 
+Q 608.6016 169.30512 608.6016 160.32384 
+L 608.6016 106.43616 
+Q 608.6016 97.45488 592.5312 97.45488 
+L 388.9728 97.45488 
+Q 372.9024 97.45488 372.9024 106.43616 
+L 372.9024 160.32384 
+Q 372.9024 169.30512 388.9728 169.30512 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 630.0288 169.30512 
+L 842.5152 169.30512 
+Q 858.5856 169.30512 858.5856 160.32384 
+L 858.5856 106.43616 
+Q 858.5856 97.45488 842.5152 97.45488 
+L 630.0288 97.45488 
+Q 613.9584 97.45488 613.9584 106.43616 
+L 613.9584 160.32384 
+Q 613.9584 169.30512 630.0288 169.30512 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #ffffff; stroke: #2e7d32; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 213.984 431.465222 
+Q 213.984 280.576136 213.984 129.687049 
+" clip-path="url(#pcb41fb0427)" style="fill: none; stroke: #6b7280; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 216.584 426.265222 
+L 213.984 431.465222 
+L 211.384 426.265222 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 211.384 134.887049 
+L 213.984 129.687049 
+L 216.584 134.887049 
+z
+" clip-path="url(#pcb41fb0427)" style="fill: #6b7280; stroke: #6b7280; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="26.496" y="41.300475" transform="rotate(-0 26.496 41.300475)">Figure 2. Five-layer digital identity architecture and commercial intervention points</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="26.496" y="59.029959" transform="rotate(-0 26.496 59.029959)">A mature digital identity system is an architecture, not a single product.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.984" y="406.082775" transform="rotate(-0 213.984 406.082775)">1. Identity register</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(432.655047 394.801884)">Civil registry, population</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(425.097352 405.439806)">register, biometrics, unique</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(469.434891 416.077728)">identifier</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(681.42275 395.055037)">Registry modernization,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(683.231125 405.357025)">deduplication, lifecycle</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(720.773594 415.659012)">events</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.984" y="338.77005" transform="rotate(-0 213.984 338.77005)">2. Credential issuance</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(435.192586 327.442284)">Card, mobile ID, wallet,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(447.323641 338.080206)">QR/NFC, verifiable</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(464.536453 348.718128)">credentials</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(689.536 327.695437)">Wallet, eID, lifecycle</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(682.454156 337.997425)">management, issuance</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(711.789219 348.299412)">operations</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.984" y="271.41045" transform="rotate(-0 213.984 271.41045)">3. Authentication service</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(438.428523 260.082684)">Real-time verification,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(449.683797 270.720606)">assurance levels,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(441.329734 281.358528)">federation, KYC, APIs</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(671.246687 260.335837)">Auth broker, IAM federation,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(692.7675 270.637825)">API gateway, fraud</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(711.161031 280.939812)">monitoring</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.984" y="204.003975" transform="rotate(-0 213.984 204.003975)">4. Consent and data management</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(455.026063 192.723084)">Citizen control,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(427.652703 203.361006)">transparency, access logs,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(445.123797 213.998928)">revocation, redress</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(676.927687 192.976237)">Consent dashboard, audit</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(681.872687 203.278225)">trail, privacy-by-design,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(697.256094 213.580212)">redress workflow</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.984" y="136.644375" transform="rotate(-0 213.984 136.644375)">5. Ecosystem activation</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(432.116219 125.363484)">Banks, telecoms, health,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(428.40157 136.001406)">education, social benefits,</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(440.043523 146.639328)">cross-border services</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(676.470562 125.616637)">Relying-party onboarding,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(673.464031 135.918625)">service catalog, incentives,</text>
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #1f2937" transform="translate(697.560844 146.220612)">sector mandates</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102a43" x="213.984" y="108.432" transform="rotate(-0 213.984 108.432)">Architecture layer</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102a43" x="490.752" y="108.432" transform="rotate(-0 490.752 108.432)">Public value</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102a43" x="736.272" y="108.432" transform="rotate(-0 736.272 108.432)">Commercial intervention</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="115.776" y="452.7144" transform="rotate(-0 115.776 452.7144)">Foundation</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="276.48" y="133.38" transform="rotate(-0 276.48 133.38)">Adoption</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7280" x="26.496" y="496.996564" transform="rotate(-0 26.496 496.996564)">Source concept: IN Groupe five-layer maturity stack; adapted for LAC commercial-opportunity analysis.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb41fb0427">
+   <rect x="8.64" y="8.64" width="892.8" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

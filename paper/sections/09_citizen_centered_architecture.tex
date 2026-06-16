@@ -1,0 +1,66 @@
+\section{Citizen-centered full-system architecture}
+
+\subsection{Life events as the organizing principle}
+
+Figure~\ref{fig:journey} organizes identity around a citizen's life and service interactions. The architecture begins with legal existence and continues through education, health, social protection, financial services, tax, professional life, travel, and end-of-life registry updates.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_07_citizen_centered_journey.pdf}
+  \caption{Citizen-centered life-event and service journey. Identity value is measured by successful, dignified access to services rather than credential issuance alone.}
+  \label{fig:journey}
+\end{figure}
+
+A life-event model clarifies authoritative sources and prevents citizens from becoming the integration layer between government agencies. For example, a birth should create a verifiable civil event that can support health and social-protection workflows. A death registration should propagate according to law to identity, benefits, electoral, and tax processes, with appropriate safeguards and audit trails.
+
+\subsection{Target logical architecture}
+
+The full-system stack in Figure~\ref{fig:full-stack} includes:
+
+\begin{itemize}
+  \item authoritative civil and identity registers;
+  \item enrollment, deduplication, quality, and adjudication;
+  \item physical and digital credential lifecycle;
+  \item authentication broker and assurance policy;
+  \item consent, data access history, and redress;
+  \item API and relying-party onboarding;
+  \item service orchestration and citizen channels;
+  \item observability, security analytics, audit, and performance management;
+  \item domestic and cross-border interoperability.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_08_full_system_commercial_stack.pdf}
+  \caption{Full-system commercial stack. The differentiated capability is coherence across citizen, government, relying-party, governance, and operational layers.}
+  \label{fig:full-stack}
+\end{figure}
+
+\subsection{Government efficiency orientation}
+
+An identity modernization program should identify service-level efficiency hypotheses before selecting technology. Examples include:
+
+\begin{itemize}
+  \item eliminating copies of identity documents already held by the state;
+  \item pre-filling forms from authoritative sources with citizen confirmation;
+  \item allowing agencies to verify attributes rather than receive full documents;
+  \item reducing duplicate enrollment and identity proofing;
+  \item enabling remote completion of procedures that do not require physical presence;
+  \item routing failed automation to assisted channels without restarting the process;
+  \item reducing manual adjudication through better data and evidence;
+  \item measuring time saved for citizens and civil servants.
+\end{itemize}
+
+\subsection{Architecture principles}
+
+The proposed principles are:
+
+\begin{enumerate}
+  \item \textbf{Authoritative by source.} Every attribute has a defined source authority and update process.
+  \item \textbf{Minimum disclosure.} Services request the minimum verified attributes required for the purpose.
+  \item \textbf{Reusable assurance.} Identity proofing and authentication evidence can be reused under clear policy.
+  \item \textbf{Human fallback.} Every automated path has a dignified and traceable assisted alternative.
+  \item \textbf{Observable operation.} Performance, failure, fraud, and inclusion are continuously measured.
+  \item \textbf{Portable architecture.} Open standards, documented interfaces, and data portability protect sovereignty.
+  \item \textbf{Regional readiness.} Domestic design anticipates cross-border semantics and trust mapping.
+\end{enumerate}

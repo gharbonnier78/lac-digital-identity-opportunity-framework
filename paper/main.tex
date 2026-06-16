@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[backend=biber,style=authoryear,natbib=true,maxcitenames=2,maxbibnames=99]{biblatex}
+\addbibresource{references.bib}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+\graphicspath{{../figures/pdf/}}
+\setlist[itemize,enumerate]{nosep,leftmargin=*}
+\setlist[description]{nosep,style=nextline,leftmargin=0pt,labelindent=0pt}
+\captionsetup{font=small,labelfont=bf}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{accent}{HTML}{2F6F8F}
+\definecolor{soft}{HTML}{F2F6F8}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=ink,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={From Identity Assets to Digital Public Infrastructure},
+  pdfauthor={Guillaume Harbonnier}
+}
+
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{LAC Digital Identity Opportunity Framework}
+\rhead{Working paper v0.1.0}
+\cfoot{\thepage\ of \pageref{LastPage}}
+
+\title{\textbf{From Identity Assets to Digital Public Infrastructure}\\[0.35em]
+\large A Maturity and Market-Opportunity Framework for Digital Identity in Latin America and the Caribbean}
+\author{Guillaume Harbonnier}
+\date{Working paper v0.1.0 -- June 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Latin America and the Caribbean have largely moved beyond the first-order question of whether citizens possess a legal identity. Many countries have civil registries, national identification numbers, biometric databases, digital government portals, electronic-signature capabilities, or mobile identity initiatives. Yet these assets do not automatically become reusable digital public infrastructure. This paper proposes a maturity and market-opportunity framework for 33 sovereign countries in the region. It distinguishes structural maturity, actual adoption, trust and governance, interoperability, and implementation feasibility. The central hypothesis is that the highest-value opportunities are often not where identity is absent, but where foundations already exist and the missing stack is orchestration: reusable authentication, consent and data governance, citizen redress, relying-party integration, service redesign, observability, and cross-border interoperability. The paper combines the UCL IIPP DPI Map, World Bank ID4D and Global Findex, OECD/IDB digital-government indicators, regional idLAC sources, national evidence, and an explicit evidence-quality protocol. It presents a preliminary country segmentation and commercial prioritization while carefully separating verified facts from analytical estimates. The result is a research and architecture framework for governments, identity authorities, multilaterals, and full-system providers seeking to convert identity assets into trusted, efficient, citizen-centered public services.
+\end{abstract}
+
+\noindent\textbf{Keywords:} digital identity; civil registration; digital public infrastructure; Latin America; Caribbean; idLAC; interoperability; citizen-centered services; biometrics; digital wallet; market opportunity; system architecture.
+
+\vspace{0.5em}
+\noindent\textbf{Research status.} This is a structured working paper and reproducible package. Country archetypes, coordinates, and opportunity tiers are preliminary and require revalidation against frozen source snapshots before being treated as final comparative results.
+
+\tableofcontents
+\newpage
+
+\input{sections/01_introduction}
+\input{sections/02_problem_and_related_work}
+\input{sections/03_conceptual_framework}
+\input{sections/04_questions_hypotheses}
+\input{sections/05_data_methodology}
+\input{sections/06_preliminary_findings}
+\input{sections/07_opportunity_model}
+\input{sections/08_country_archetypes}
+\input{sections/11_regional_interoperability}
+\input{sections/09_citizen_centered_architecture}
+\input{sections/10_trust_security_biometrics}
+\input{sections/12_validation_limitations}
+\input{sections/13_implementation_roadmap}
+\input{sections/14_conclusion}
+
+\appendix
+\input{sections/a_country_snapshot}
+\input{sections/b_sources_and_fields}
+\input{sections/c_figure_notes}
+
+\printbibliography[title={References}]
+
+\end{document}

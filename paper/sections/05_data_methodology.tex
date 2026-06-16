@@ -1,0 +1,77 @@
+\section{Data and methodology}
+
+\subsection{Unit of analysis and scope}
+
+The unit of analysis is the country-level identity ecosystem. The scope is 33 sovereign LAC states, following the comparable regional perimeter used in the preliminary report \citep{harbonnier2026regional}. Dependent territories are excluded from the main table because their identity governance and source coverage are not consistently comparable with sovereign national systems.
+
+A country can contain multiple credentials or authentication schemes. The analysis should therefore record the dominant national system and important parallel systems rather than assuming a single monolithic architecture.
+
+\subsection{Source families}
+
+Table~\ref{tab:source-registry} summarizes the principal public source families. The full machine-readable registry is committed in \texttt{data/source\_registry.csv}.
+
+\input{generated/source_registry_table.tex}
+
+No single source is sufficient. UCL provides structural coverage; ID4D provides identity ownership and use; OECD/IDB describes digital-government capability; OAS and Red GEALC document regional coordination; national authorities provide operational metrics; legal and procurement sources validate status and supplier participation.
+
+\subsection{Variable families}
+
+The future empirical dataset is organized into five blocks.
+
+\paragraph{Structural foundation.} Credential status, civil-register linkage, uniqueness, biometrics, authentication, government portal, KYC, sectoral use, and implementation status.
+
+\paragraph{Trust and governance.} Dedicated regulation, legal equivalence, procedural rules, data protection, published terms, correction rights, breach notification, independent oversight, and effective redress.
+
+\paragraph{Adoption and operations.} Foundational-ID ownership, online e-ID ownership, reported use, active accounts, authentication transactions, integrated services, relying parties, failure rates, manual review, and fraud outcomes.
+
+\paragraph{Government platform readiness.} Shared services, API governance, data exchange, user-centered design, digital-by-design administration, and proactive service capability.
+
+\paragraph{Interoperability and sustainability.} idLAC participation, demonstrated cross-border service execution, standards alignment, domestic federation, operating model, funding, skills transfer, vendor portability, and observability.
+
+\subsection{Encoding and missing data}
+
+Binary variables are encoded as 0 or 1. Partial or pilot conditions can be represented as 0.5 when the source supports a meaningful intermediate state. Missing information remains missing rather than being automatically coded as absence. This distinction is crucial for small Caribbean states where public documentation may be sparse.
+
+Country records with more than 30\% missing analytical fields should receive an explicit low-confidence label. Expert overrides must record the source, reason, previous value, new value, and reviewer.
+
+\subsection{Maturity sub-indices}
+
+A publication-ready model should avoid one undifferentiated score. Let:
+
+\begin{align}
+S_i &= \text{structural and technical readiness},\\
+T_i &= \text{trust and governance},\\
+A_i &= \text{adoption and operational use},\\
+G_i &= \text{digital-government platform readiness},\\
+I_i &= \text{interoperability and sustainability}.
+\end{align}
+
+Each sub-index should be normalized to $[0,1]$ and reported separately. A composite maturity value can be used for visualization, but it should not hide asymmetric profiles.
+
+\subsection{Clustering}
+
+K-means with $k=4$ is an interpretable baseline because it aligns with the four maturity conversations used in prior work \citep{ingroupe2026}. However, mixed binary, ordinal, and continuous variables make K-medoids with Gower distance especially relevant. The planned robustness program includes:
+
+\begin{itemize}
+  \item K-means with multiple seeds;
+  \item K-medoids with Gower distance;
+  \item Ward hierarchical clustering;
+  \item silhouette and gap statistics;
+  \item bootstrap cluster stability;
+  \item adjusted Rand index across methods;
+  \item leave-one-variable-out sensitivity;
+  \item clustering with and without adoption variables.
+\end{itemize}
+
+Figure~\ref{fig:maturity-map} uses preliminary expert-coded coordinates to make the research design visible. It is not presented as the output of the final clustering model.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_03_lac_maturity_map.pdf}
+  \caption{Preliminary LAC maturity archetypes. Bubble positions and sizes are analytical estimates for research design and require dataset validation.}
+  \label{fig:maturity-map}
+\end{figure}
+
+\subsection{Reproducibility}
+
+The repository commits the preliminary country table, adoption excerpt, figure coordinates, opportunity estimates, source registry, and field definitions. Scripts validate schemas, expected country coverage, categorical values, and score ranges. The next release should add automated source ingestion, observation-year harmonization, and a complete override log.

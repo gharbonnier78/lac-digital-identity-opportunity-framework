@@ -1,0 +1,34 @@
+country,iso3,subregion,preliminary_archetype,research_priority,principal_missing_stack,evidence_confidence,analytical_rationale
+Argentina,ARG,South America,Leader,Tier 2,Adoption analytics; relying-party metrics; advanced wallet and interoperability,Medium,Strong structural platform; opportunity is deepening and measurable ecosystem usage.
+Bolivia,BOL,South America,Technology-focused,Tier 2,Data protection; redress; trust governance; adoption expansion,Medium,"Digital citizenship assets exist, but trust and measurable adoption remain gaps."
+Brazil,BRA,South America,Leader,Tier 1,Federal-state harmonization; advanced authentication; consent; idLAC interoperability,High,Large-scale identity and government-service ecosystem with high modernization momentum.
+Chile,CHL,South America,Technology-focused,Tier 1,Next-generation credential/wallet; legal assurance; private-sector and idLAC integration,High,Very high measured adoption; next step is portable and cross-sector identity.
+Colombia,COL,South America,Leader,Tier 1,Usage measurement; authentication orchestration; citizen journeys; private relying parties,High,"Strong identity authority and digital-government assets, with an adoption evidence gap."
+Ecuador,ECU,South America,Technology-focused,Tier 2,Mass authentication; service activation; operational metrics,Medium,"Good structural basis but still needs scaled, reusable authentication."
+Guyana,GUY,South America,Regulation-driven,Tier 2,First high-volume services; ecosystem onboarding; authentication gateway,Medium,Governance direction is stronger than demonstrated multi-sector usage.
+Paraguay,PRY,South America,Technology-focused,Tier 2,Data protection; redress; incident transparency; trust layer,Medium,Strong usage signals coexist with governance and protection gaps.
+Peru,PER,South America,Leader,Tier 1,DNIe/ID Peru adoption; civil-registry modernization; high-volume services; idLAC,High,Strong RENIEC and credential foundations; adoption and service integration can expand.
+Suriname,SUR,South America,Nascent,Monitor,Public roadmap; legal basis; authentication layer; metrics,Low,"Public evidence remains sparse, reducing near-term actionability."
+Uruguay,URY,South America,Leader,Tier 1,Cross-border trust; reusable credentials; adoption metrics; regional reference architecture,High,Mature small-state platform and an idLAC anchor.
+Venezuela,VEN,South America,Nascent,Monitor,Legal clarity; transparency; data protection; modern authentication,Low,Institutional opacity and weak public evidence limit feasible engagement.
+Mexico,MEX,Mexico & Central America,Technology-focused,Tier 1,Federation across CURP/e.firma/logins; assurance model; API governance,Medium,"Very large market and strong assets, but fragmented identity architecture."
+Belize,BLZ,Mexico & Central America,Nascent,Tier 3,Foundational credential; civil registry; authentication; roadmap,Medium,"Compact scope and multilateral roadmap potential, but weak current stack."
+Costa Rica,CRI,Mexico & Central America,Nascent,Tier 2,Reusable authentication; inter-service federation; adoption metrics,Medium,Strong institutions make a transition from pilot to reusable identity plausible.
+El Salvador,SLV,Mexico & Central America,Technology-focused,Tier 2,Multi-sector services; relying-party onboarding; transaction metrics,Medium,Technical assets are present but operational breadth is not well documented.
+Guatemala,GTM,Mexico & Central America,Nascent,Tier 3,Public roadmap; legal and data governance; authentication foundations,Low,"Large need, but data and institutional visibility are limited."
+Honduras,HND,Mexico & Central America,Technology-focused,Tier 2,Data protection; redress; service interoperability; operational governance,Medium,"Project momentum exists, while trust safeguards remain weak."
+Nicaragua,NIC,Mexico & Central America,Nascent,Monitor,National strategy; authentication; legal safeguards; public metrics,Low,Limited public evidence and uncertain institutional feasibility.
+Panama,PAN,Mexico & Central America,Nascent,Tier 2,Credential/status clarification; authentication at scale; normalized metrics,Medium,Adoption signals are promising but structural classification remains inconsistent.
+Cuba,CUB,Caribbean,Nascent,Monitor,Modern digital authentication; service gateway; transparency,Low,Strong administrative identity does not yet equal DPI-like online identity.
+Dominican Republic,DOM,Caribbean,Nascent,Tier 2,Digital credential; portal authentication; redress; idLAC-ready architecture,Medium,Strong civil identity and regional momentum create a transition opportunity.
+Haiti,HTI,Caribbean,Nascent,Foundation / donor-led,Civil registry reconstruction; unique identity; assisted enrollment; trust,Low,Foundational state and registry needs precede advanced wallet or authentication work.
+Jamaica,JAM,Caribbean,Regulation-driven,Tier 2,Operational rollout; first relying parties; high-volume services; adoption dashboard,High,NIDS governance is advanced relative to demonstrated ecosystem usage.
+Antigua and Barbuda,ATG,Caribbean,Nascent,Tier 3,Roadmap; legal status; credential and authentication portal,Low,Small-state scope favors a shared or modular regional model.
+Bahamas,BHS,Caribbean,Nascent,Tier 3,Identity-payment convergence; national credential; service activation,Medium,Digital-payment maturity creates a useful anchor for an identity layer.
+Barbados,BRB,Caribbean,Nascent,Tier 3,Trident rollout; usage evidence; relying-party integrations,Medium,Pilot assets exist but adoption evidence remains thin.
+Dominica,DMA,Caribbean,Nascent,Tier 3,Digitized civil identity; basic credential; shared authentication,Low,A regional shared-service approach is more plausible than a heavy bespoke stack.
+Grenada,GRD,Caribbean,Nascent,Tier 3,Governance; authentication; service pilot; metrics,Low,Pilot-stage opportunity suited to a modular shared architecture.
+Saint Kitts and Nevis,KNA,Caribbean,Nascent,Tier 3,Roadmap; governance; official portal; authentication,Low,Limited documentation suggests a design-first engagement.
+Saint Lucia,LCA,Caribbean,Nascent,Tier 3,Minimum viable credential; legal framework; public-service pilot,Low,"A small, staged implementation could demonstrate early value."
+Saint Vincent and the Grenadines,VCT,Caribbean,Nascent,Tier 3,Legal basis; pilot industrialization; metrics; regional interoperability,Low,"Regional support exists, but public evidence is limited."
+Trinidad and Tobago,TTO,Caribbean,Nascent,Tier 2,High-volume public services; authentication gateway; adoption metrics,Medium,Institutional and economic scale make a full service-oriented architecture relevant.

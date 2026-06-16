@@ -1,0 +1,59 @@
+\section{Conceptual framework: from credential to service infrastructure}
+
+\subsection{A five-layer identity architecture}
+
+A mature identity system is modeled as five interdependent layers, adapted from the five-layer stack described by IN Groupe \citep{ingroupe2026}.
+
+\begin{enumerate}
+  \item \textbf{Identity register and civil-registration foundation.} The authoritative person record, lifecycle events, uniqueness controls, and links to births, deaths, civil status, nationality, and other feeder systems.
+  \item \textbf{Credential issuance.} Physical and digital credentials, personalization, cryptographic keys, secure elements, mobile activation, recovery, suspension, and revocation.
+  \item \textbf{Authentication and identity proofing.} Real-time verification, levels of assurance, remote onboarding, biometrics, device binding, federation, and step-up authentication.
+  \item \textbf{Consent, data governance, and redress.} Purpose limitation, selective disclosure, data-access history, correction, revocation of consent, complaints, independent oversight, and evidence of decisions.
+  \item \textbf{Ecosystem and service activation.} Government portals, finance, telecommunications, healthcare, education, social protection, tax, travel, and other relying parties.
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_02_five_layer_stack.pdf}
+  \caption{Five-layer digital identity architecture and typical intervention points. The ecosystem layer determines whether the other layers become widely used infrastructure.}
+  \label{fig:five-layers}
+\end{figure}
+
+The layers are not a strict waterfall. For example, the design of high-volume health or social-protection services can reveal registry-quality problems, while private-sector KYC can create a sustainable authentication transaction model. However, the architecture must prevent downstream scale from amplifying upstream errors. A weak identity register can propagate incorrect data through every connected service.
+
+\subsection{Citizen-centered rather than credential-centered design}
+
+A citizen-centered model evaluates identity through life events and service outcomes. The citizen should not need to understand which agency owns a source register or which cryptographic protocol is used. The state and its partners should instead provide a coherent journey with clear responsibilities, accessible alternatives, and traceable decisions.
+
+This changes the optimization target. A credential-centered program tends to measure cards issued, applications downloaded, or biometric records enrolled. A service-centered program additionally measures:
+
+\begin{itemize}
+  \item successful completion of high-volume public services;
+  \item time and travel avoided by citizens;
+  \item reduction in duplicate document requests;
+  \item enrollment and authentication failure by population group;
+  \item time to correct an identity error;
+  \item number and diversity of relying parties;
+  \item fraud, manual review, and exception-handling outcomes;
+  \item trust, consent, and accessibility indicators.
+\end{itemize}
+
+\subsection{Physical and digital coexistence}
+
+The transition to wallets and verifiable credentials does not make physical identity obsolete. Physical credentials remain important for inclusion, offline operation, border crossing, recovery, and issuance of higher-assurance digital credentials. The architecture should therefore support coexistence rather than a false choice between card and mobile identity.
+
+\subsection{Full-system architecture as the differentiated capability}
+
+The missing capability in many programs is not another isolated component. It is the ability to align institutions, data, technology, operations, law, and service design. In this paper, a \emph{full-system architect} is responsible for the coherence of the whole:
+
+\begin{itemize}
+  \item citizen needs and exception paths;
+  \item civil registry and identity authority;
+  \item digital-government and sector agencies;
+  \item private relying parties;
+  \item security, biometrics, cryptography, and privacy;
+  \item funding, operations, observability, and evolution;
+  \item domestic and regional interoperability.
+\end{itemize}
+
+The role is not to replace sovereign decision-making. It is to make architectural trade-offs explicit, preserve state control over data and roadmap, and ensure that procured components form a sustainable public infrastructure.

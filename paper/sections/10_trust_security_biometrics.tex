@@ -1,0 +1,56 @@
+\section{Trust, security, biometrics, and continuous assurance}
+
+\subsection{Trust is an architectural output}
+
+Trust should not be reduced to a communication campaign. Citizens need to know what data is used, by whom, for what purpose, and how to correct an error. The ID4D guidance emphasizes legal, administrative, and technical safeguards as a combined design problem \citep{worldbankguide}. The IN Groupe maturity analysis likewise identifies redress and procedural safeguards as structural differentiators \citep{ingroupe2026}.
+
+A practical trust layer includes:
+
+\begin{itemize}
+  \item published purposes and legal authority;
+  \item data minimization and retention controls;
+  \item citizen-visible access history where appropriate;
+  \item accessible correction and appeal;
+  \item independent oversight and enforcement;
+  \item incident and breach notification;
+  \item auditable automated decisions;
+  \item clear separation between identification, verification, and authorization.
+\end{itemize}
+
+\subsection{Biometrics are part of a lifecycle, not an isolated matcher}
+
+Biometric performance depends on capture quality, population characteristics, environment, threshold policy, adjudication, and fallback. The 2026 Biometrics Institute report repeatedly emphasizes continuous governance, inclusion, liveness, capture integrity, and independent assurance rather than one-time component compliance \citep{biometricsinstitute2026}.
+
+A national identity architecture should therefore measure:
+
+\begin{itemize}
+  \item failure to acquire and failure to enroll;
+  \item sample quality by modality, device, site, and operator;
+  \item false-match and false-non-match trade-offs at operational thresholds;
+  \item presentation and injection attack outcomes;
+  \item demographic and environmental performance;
+  \item recapture, manual review, and exception paths;
+  \item drift after algorithm, sensor, or population change;
+  \item privacy and template-protection controls.
+\end{itemize}
+
+\subsection{Deepfakes and injection attacks change remote identity proofing}
+
+The threat is no longer limited to a photograph or mask presented to a camera. Synthetic media can be injected into the software or transmission path, bypassing naive liveness controls. A modern remote-proofing architecture combines document authenticity, NFC where available, secure capture, device integrity, presentation-attack detection, injection-attack detection, transaction risk, and independent testing.
+
+This reinforces the full-system thesis: selecting a strong facial matcher does not secure the end-to-end journey. The state must govern capture, evidence, device trust, recovery, monitoring, and incident response.
+
+\subsection{System-of-systems examples must be treated carefully}
+
+Vendor architectures can illustrate how modular front ends, centralized management, biometric matching, risk assessment, and operations fit together. For example, the BORDERGUARD brochure describes an end-to-end border suite with crossing-point equipment, centralized intelligence, biometric matching, and targeting \citep{idemia2026borderguard}. Such material is useful for architectural decomposition, but it is not independent evidence of country need, procurement status, or comparative performance.
+
+\subsection{Evidence hierarchy}
+
+Figure~\ref{fig:evidence} formalizes the evidence discipline used throughout this repository.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figure_09_evidence_quality_pyramid.pdf}
+  \caption{Evidence-quality pyramid. Official, multilateral, and standards evidence supports final claims; vendor and AI-generated material should remain clearly qualified.}
+  \label{fig:evidence}
+\end{figure}

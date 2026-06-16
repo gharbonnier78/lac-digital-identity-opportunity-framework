@@ -1,0 +1,10 @@
+country,iso3,foundational_id_pct,online_digital_id_pct,reported_online_use_pct,remote_auth_available,note
+Chile,CHL,98.2,85.2,69.2,Yes,Latest comparable non-missing public series used in preliminary report
+Brazil,BRA,98.5,50.7,81.9,Yes,Latest comparable non-missing public series used in preliminary report
+Panama,PAN,98.5,25.3,40.6,Yes,Structural classification and adoption indicators require reconciliation
+Argentina,ARG,99.3,22.8,52.3,Yes,Strong foundational coverage; online e-ID ownership lower than base ID
+Paraguay,PRY,99.6,21.3,68.6,Yes,High reported use relative to e-ID ownership; validate definitions
+Peru,PER,98.8,14.3,27.7,Yes,Strong infrastructure with room for broader citizen use
+Colombia,COL,98.4,8.1,,Yes,Usage value not available in the preliminary harmonized extract
+El Salvador,SLV,98.3,8.0,,Yes,Usage value not available in the preliminary harmonized extract
+Bolivia,BOL,98.7,4.7,,Yes,Usage value not available in the preliminary harmonized extract

@@ -1,0 +1,521 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{biometricsinstitute2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1a2cd23ab8d437c40e14914e9aa1be9e}{%
+           family={{Biometrics Institute}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Biometrics Institute}%
+      }
+      \strng{namehash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{fullhash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{fullhashraw}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{bibnamehash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{authorbibnamehash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{authornamehash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{authorfullhash}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \strng{authorfullhashraw}{1a2cd23ab8d437c40e14914e9aa1be9e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Industry-association compilation; individual submissions are not endorsed by the Institute.}
+      \field{title}{Keeping It Real: Concepts and Solutions Report}
+      \field{type}{techreport}
+      \field{year}{2026}
+    \endentry
+    \entry{eavesrao2025dpi}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=072c02d81b1b233ce08ea9d2456118ee}{%
+           family={Eaves},
+           familyi={E\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b9c4866d03607cb897bb52f19422d5f2}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Karthik},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {UCL Institute for Innovation}%
+        {Public Purpose}%
+      }
+      \strng{namehash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{fullhash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{fullhashraw}{03fb245856f75f01df068acd4410c8ae}
+      \strng{bibnamehash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{authorbibnamehash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{authornamehash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{authorfullhash}{03fb245856f75f01df068acd4410c8ae}
+      \strng{authorfullhashraw}{03fb245856f75f01df068acd4410c8ae}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{IIPP Working Paper 2025-01}
+      \field{title}{Digital Public Infrastructure: A Framework for Conceptualisation and Measurement}
+      \field{type}{techreport}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.ucl.ac.uk/bartlett/public-purpose/publications/2025/jan/digital-public-infrastructure-framework-conceptualisation-and-measurement
+      \endverb
+      \verb{url}
+      \verb https://www.ucl.ac.uk/bartlett/public-purpose/publications/2025/jan/digital-public-infrastructure-framework-conceptualisation-and-measurement
+      \endverb
+    \endentry
+    \entry{fetter2025state}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=bde330ff25bf5099de4d5d519bb84c21}{%
+           family={Fetter},
+           familyi={F\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b9c4866d03607cb897bb52f19422d5f2}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Karthik},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=072c02d81b1b233ce08ea9d2456118ee}{%
+           family={Eaves},
+           familyi={E\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {UCL Institute for Innovation}%
+        {Public Purpose}%
+      }
+      \strng{namehash}{913e1e95d915d9c788c540b82821c4b8}
+      \strng{fullhash}{cca126658df5069c4ffb6770da89e659}
+      \strng{fullhashraw}{cca126658df5069c4ffb6770da89e659}
+      \strng{bibnamehash}{cca126658df5069c4ffb6770da89e659}
+      \strng{authorbibnamehash}{cca126658df5069c4ffb6770da89e659}
+      \strng{authornamehash}{913e1e95d915d9c788c540b82821c4b8}
+      \strng{authorfullhash}{cca126658df5069c4ffb6770da89e659}
+      \strng{authorfullhashraw}{cca126658df5069c4ffb6770da89e659}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{IIPP Policy Report 2025/06}
+      \field{title}{2025 State of Digital Public Infrastructure Report}
+      \field{type}{techreport}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://dpimap.org/iipp-state-of-dpi-report-2025.pdf
+      \endverb
+      \verb{url}
+      \verb https://dpimap.org/iipp-state-of-dpi-report-2025.pdf
+      \endverb
+    \endentry
+    \entry{harbonnier2026regional}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6148b60283ecae04fbfe07b46de55b95}{%
+           family={Harbonnier},
+           familyi={H\bibinitperiod},
+           given={Guillaume},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{fullhash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{fullhashraw}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{bibnamehash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{authorbibnamehash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{authornamehash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{authorfullhash}{6148b60283ecae04fbfe07b46de55b95}
+      \strng{authorfullhashraw}{6148b60283ecae04fbfe07b46de55b95}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Preliminary working document and country-coding source for this research package.}
+      \field{title}{Maturity of Digital Identities in Latin America and the Caribbean}
+      \field{year}{2026}
+    \endentry
+    \entry{idemia2026borderguard}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4a7cbfe0878cd7e6c93ec80b1c6fb919}{%
+           family={{IDEMIA Public Security}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {IDEMIA Public Security}%
+      }
+      \strng{namehash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{fullhash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{fullhashraw}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{bibnamehash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{authorbibnamehash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{authornamehash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{authorfullhash}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \strng{authorfullhashraw}{4a7cbfe0878cd7e6c93ec80b1c6fb919}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Product brochure used only as an architecture example.}
+      \field{title}{BORDERGUARD: Person-Centric, Intelligence-Driven Border Control}
+      \field{type}{techreport}
+      \field{year}{2026}
+    \endentry
+    \entry{ingroupe2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2d1d2ff71290f855d18ddb352fdbe743}{%
+           family={{IN Groupe}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {IN Groupe}%
+      }
+      \strng{namehash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{fullhash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{fullhashraw}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{bibnamehash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{authorbibnamehash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{authornamehash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{authorfullhash}{2d1d2ff71290f855d18ddb352fdbe743}
+      \strng{authorfullhashraw}{2d1d2ff71290f855d18ddb352fdbe743}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{note}{White paper. Analytical conclusions and cluster labels are the publisher's own analysis.}
+      \field{title}{Digital Identity: Infrastructure that Changes Everything. The Secrets of Countries that Have Achieved Scale}
+      \field{type}{techreport}
+      \field{year}{2026}
+    \endentry
+    \entry{idbinteroperability}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4da7a831913bc3f149e63cfb538a2b3}{%
+           family={{Inter-American Development Bank}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{fullhash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{fullhashraw}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{bibnamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorbibnamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authornamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorfullhash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorfullhashraw}{e4da7a831913bc3f149e63cfb538a2b3}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Regional digital identity interoperability demonstration}
+      \field{title}{IDB Drives Digital Integration in Latin America and the Caribbean}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.iadb.org/en/news/idb-drives-digital-integration-latin-america-and-caribbean
+      \endverb
+      \verb{url}
+      \verb https://www.iadb.org/en/news/idb-drives-digital-integration-latin-america-and-caribbean
+      \endverb
+    \endentry
+    \entry{idbrgt4698}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4da7a831913bc3f149e63cfb538a2b3}{%
+           family={{Inter-American Development Bank}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{fullhash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{fullhashraw}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{bibnamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorbibnamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authornamehash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorfullhash}{e4da7a831913bc3f149e63cfb538a2b3}
+      \strng{authorfullhashraw}{e4da7a831913bc3f149e63cfb538a2b3}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Project approved 2025-10-24; status listed as implementation. Accessed 2026-06-16}
+      \field{title}{Improving Digital ID and Civil Registries in Latin America and the Caribbean (RG-T4698)}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.iadb.org/en/project/RG-T4698
+      \endverb
+      \verb{url}
+      \verb https://www.iadb.org/en/project/RG-T4698
+      \endverb
+    \endentry
+    \entry{oecdidb2024}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bdbed435a416a918aa494017fda4c7fb}{%
+           family={{OECD}},
+           familyi={O\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=e4da7a831913bc3f149e63cfb538a2b3}{%
+           family={{Inter-American Development Bank}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {OECD Publishing}%
+      }
+      \strng{namehash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{fullhash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{fullhashraw}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{bibnamehash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{authorbibnamehash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{authornamehash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{authorfullhash}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \strng{authorfullhashraw}{73e0d5cadbb97dbd2a0eb6754ea321b3}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{2023 OECD/IDB Digital Government Index of Latin America and the Caribbean}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1787/10b82c83-en
+      \endverb
+      \verb{urlraw}
+      \verb https://www.oecd.org/en/publications/2023-oecd-idb-digital-government-index-of-latin-america-and-the-caribbean_10b82c83-en.html
+      \endverb
+      \verb{url}
+      \verb https://www.oecd.org/en/publications/2023-oecd-idb-digital-government-index-of-latin-america-and-the-caribbean_10b82c83-en.html
+      \endverb
+    \endentry
+    \entry{oasidlac2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5af382ebfe0612c634a2b31f76815a57}{%
+           family={{Organization of American States}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{fullhash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{fullhashraw}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{bibnamehash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{authorbibnamehash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{authornamehash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{authorfullhash}{5af382ebfe0612c634a2b31f76815a57}
+      \strng{authorfullhashraw}{5af382ebfe0612c634a2b31f76815a57}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{4}
+      \field{note}{Press release E-054/26, accessed 2026-06-16}
+      \field{title}{idLAC Accelerates Progress toward Regional Digital Identity Interoperability}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.oas.org/en/media_center/press_release.asp?sCodigo=E-054%2F26
+      \endverb
+      \verb{url}
+      \verb https://www.oas.org/en/media_center/press_release.asp?sCodigo=E-054%2F26
+      \endverb
+    \endentry
+    \entry{uclidpimap2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a12ebe88a5b509c36fc27f9402091be7}{%
+           family={{UCL Institute for Innovation and Public Purpose}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{fullhash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{fullhashraw}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{bibnamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorbibnamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authornamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorfullhash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorfullhashraw}{a12ebe88a5b509c36fc27f9402091be7}
+      \field{extraname}{1}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Dataset and country pages}
+      \field{note}{Accessed 2026-06-16}
+      \field{title}{Digital Public Infrastructure Map: Data}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://dpimap.org/data/
+      \endverb
+      \verb{url}
+      \verb https://dpimap.org/data/
+      \endverb
+    \endentry
+    \entry{uclidpimethod}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a12ebe88a5b509c36fc27f9402091be7}{%
+           family={{UCL Institute for Innovation and Public Purpose}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{fullhash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{fullhashraw}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{bibnamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorbibnamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authornamehash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorfullhash}{a12ebe88a5b509c36fc27f9402091be7}
+      \strng{authorfullhashraw}{a12ebe88a5b509c36fc27f9402091be7}
+      \field{extraname}{2}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed 2026-06-16}
+      \field{title}{Digital Public Infrastructure Map: Methodology}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://dpimap.org/methodology/
+      \endverb
+      \verb{url}
+      \verb https://dpimap.org/methodology/
+      \endverb
+    \endentry
+    \entry{worldbankdata360id4d}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhashraw}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhashraw}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed 2026-06-16}
+      \field{title}{Data360: Identification for Development Dataset}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://data360.worldbank.org/en/dataset/WB_ID4D
+      \endverb
+      \verb{url}
+      \verb https://data360.worldbank.org/en/dataset/WB_ID4D
+      \endverb
+    \endentry
+    \entry{worldbankid4d2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ee9a047c974839ee9e084ec4a1072faf}{%
+           family={{World Bank Identification for Development}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{fullhash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{fullhashraw}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{bibnamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorbibnamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authornamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorfullhash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorfullhashraw}{ee9a047c974839ee9e084ec4a1072faf}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Global dataset and metadata}
+      \field{note}{Accessed 2026-06-16}
+      \field{title}{ID4D Global Dataset 2025}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://id4d.worldbank.org/global-dataset
+      \endverb
+      \verb{url}
+      \verb https://id4d.worldbank.org/global-dataset
+      \endverb
+    \endentry
+    \entry{worldbankguide}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ee9a047c974839ee9e084ec4a1072faf}{%
+           family={{World Bank Identification for Development}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{fullhash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{fullhashraw}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{bibnamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorbibnamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authornamehash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorfullhash}{ee9a047c974839ee9e084ec4a1072faf}
+      \strng{authorfullhashraw}{ee9a047c974839ee9e084ec4a1072faf}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed 2026-06-16}
+      \field{title}{ID4D Practitioner's Guide}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://id4d.worldbank.org/guide
+      \endverb
+      \verb{url}
+      \verb https://id4d.worldbank.org/guide
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

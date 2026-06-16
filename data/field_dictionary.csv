@@ -1,0 +1,8 @@
+field,type,allowed_or_expected_values,definition
+preliminary_archetype,categorical,Nascent | Technology-focused | Regulation-driven | Leader,Expert-reviewed preliminary class; not a legal or procurement assessment.
+research_priority,categorical,Tier 1 | Tier 2 | Tier 3 | Monitor | Foundation / donor-led,"Research/commercial prioritization, not a revenue forecast."
+technology_axis_0_100,numeric,0-100,Illustrative position for Figure 3 pending full reproducible scoring.
+governance_axis_0_100,numeric,0-100,Illustrative position for Figure 3 pending full reproducible scoring.
+feasibility_score_0_100,numeric,0-100,"Analytical estimate combining readiness, funding signals, and ability to execute."
+opportunity_pressure_0_100,numeric,0-100,"Analytical estimate combining population scale, service pain, modernization pressure, and gap."
+evidence_confidence,categorical,High | Medium | Low,"Confidence in public evidence, not confidence in future procurement."
