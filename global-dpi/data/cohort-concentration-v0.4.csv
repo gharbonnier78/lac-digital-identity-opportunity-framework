@@ -1,0 +1,5 @@
+screen,contracts,supplier_ids,allocated_usd,hhi_10000,largest_share
+identity,56,59,163870084.65,565.5,0.1620
+payments,7,6,13129774.10,1789.3,0.2433
+data_exchange,11,11,16071251.50,2698.9,0.3645
+identity;data_exchange,1,1,1603034.97,,1.0
