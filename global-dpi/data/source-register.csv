@@ -1,0 +1,18 @@
+source_id,source,role,url
+S01,UCL DPI Map,architecture,https://dpimap.org/data/
+S02,ID4D,identity demand,https://id4d.worldbank.org/global-dataset
+S03,Global Findex,financial inclusion,https://www.worldbank.org/en/publication/globalfindex
+S04,FASTT,payment systems,https://fastpayments.worldbank.org/global-tracker
+S05,World Bank STEP,procurement,https://financesone.worldbank.org/d/DS00005
+S06,OCDS,procurement,https://data.open-contracting.org/en/
+S07,TED,procurement,https://ted.europa.eu/
+S08,IDB,procurement,https://data.iadb.org/dataset/idb-project-procurement-contract-awards-data
+S09,ADB,procurement,https://data.adb.org/dataset/operational-procurement-database
+S10,AfDB,procurement,https://www.afdb.org/en/documents/project-related-procurement/contract-awards
+S11,UNGM,procurement,https://www.ungm.org/Shared/KnowledgeCenter/Pages/asr_data
+S12,MOSIP Marketplace,discovery,https://marketplace.mosip.io/
+S13,DPGA,deployment,https://www.digitalpublicgoods.net/dpgs-for-dpi
+S14,Mojaloop,discovery,https://mojaloop.io/implementer-directory/
+S15,NIIS,data exchange,https://www.niis.org/
+S16,GLEIF,entity resolution,https://www.gleif.org/en/lei-data/gleif-api
+S17,NIST FRTE,benchmark,https://www.nist.gov/programs-projects/face-recognition-technology-evaluation-frte
